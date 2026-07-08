@@ -7,6 +7,7 @@ C:\Users\pc\Desktop\spring2026\.NET Software Development\Week 1\projects\CSE-325
 C:\Users\pc\Desktop\spring2026\.NET Software Development\Week 1\projects\CSE-325-.NET-Software-Development\U01-Build-DotNet-Applications\FirstCSharpApp\obj\Debug\net8.0\FirstCSharpApp.AssemblyInfoInputs.cache
 C:\Users\pc\Desktop\spring2026\.NET Software Development\Week 1\projects\CSE-325-.NET-Software-Development\U01-Build-DotNet-Applications\FirstCSharpApp\obj\Debug\net8.0\FirstCSharpApp.AssemblyInfo.cs
 C:\Users\pc\Desktop\spring2026\.NET Software Development\Week 1\projects\CSE-325-.NET-Software-Development\U01-Build-DotNet-Applications\FirstCSharpApp\obj\Debug\net8.0\FirstCSharpApp.csproj.CoreCompileInputs.cache
+C:\Users\pc\Desktop\spring2026\.NET Software Development\Week 1\projects\CSE-325-.NET-Software-Development\U01-Build-DotNet-Applications\FirstCSharpApp\obj\Debug\net8.0\FirstCSharpApp.sourcelink.json
 C:\Users\pc\Desktop\spring2026\.NET Software Development\Week 1\projects\CSE-325-.NET-Software-Development\U01-Build-DotNet-Applications\FirstCSharpApp\obj\Debug\net8.0\FirstCSharpApp.dll
 C:\Users\pc\Desktop\spring2026\.NET Software Development\Week 1\projects\CSE-325-.NET-Software-Development\U01-Build-DotNet-Applications\FirstCSharpApp\obj\Debug\net8.0\refint\FirstCSharpApp.dll
 C:\Users\pc\Desktop\spring2026\.NET Software Development\Week 1\projects\CSE-325-.NET-Software-Development\U01-Build-DotNet-Applications\FirstCSharpApp\obj\Debug\net8.0\FirstCSharpApp.pdb

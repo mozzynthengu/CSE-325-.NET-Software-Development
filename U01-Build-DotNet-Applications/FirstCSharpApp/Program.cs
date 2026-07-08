@@ -1,7 +1,7 @@
 ﻿Console.WriteLine("Hello CSE325!");
 Console.WriteLine("I am learning C# and .NET.");
 
-string student = "Daniel nthenggu";
+string student = "Daniel Nthengu";
 int week = 1;
 
 Console.WriteLine($"Student: {student}");
